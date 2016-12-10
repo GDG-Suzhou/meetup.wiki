@@ -18,6 +18,7 @@
 
 活动宣传
 -
+- [x] Google 活动登记 [@DerekGrant](https://github.com/DerekGrant)
 - [x] 宣传文案 [@hewen1125](https://github.com/hewen1125) 截止日期: 2016年12月10日
 - [x] 报名表和调查表 [@hewen1125](https://github.com/hewen1125) 截止日期: 22016年12月10日
 - [ ] 反馈表 [@hewen1125](https://github.com/hewen1125) 截止日期: 2016年12月10日
