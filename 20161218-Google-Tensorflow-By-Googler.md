@@ -10,7 +10,7 @@
 - [x] 提纲提交时间: 2016年12月09日
 - [ ] PPT 提交日期: 
 - [ ] 审稿人:
-- [x] 赞助确定: 本次有GDG主办
+- [x] 赞助确定: 本次由GDG主办
 - [ ] 志愿者及其安排，编入后续具体事项中
    * [@hewen1125](https://github.com/hewen1125) 
    * [@William-Sang](https://github.com/William-Sang) 
