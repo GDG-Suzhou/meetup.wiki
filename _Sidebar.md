@@ -1,4 +1,4 @@
-# GDG Suzhou 活动发布
+**GDG Suzhou 活动发布**
 
 - [微博](http://weibo.com/gdgsuzhou)
 - [网站](http://www.gdg-suzhou.org)
