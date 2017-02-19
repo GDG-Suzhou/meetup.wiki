@@ -4,6 +4,8 @@
 
 ## 志愿者名单
 
+直接是 Github 用户名，如果愿意，加一段个人介绍。
+
 ## 历次活动组织流程
 
 - [2016-12-18 Google Tensorflow By Googler](https://github.com/GDG-Suzhou/meetup/wiki/20161218-Google-Tensorflow-By-Googler)
