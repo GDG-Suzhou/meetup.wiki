@@ -2,10 +2,16 @@
 
 [2017 年度规划](https://github.com/GDG-Suzhou/meetup/wiki/2017-%E5%B9%B4%E5%BA%A6%E8%A7%84%E5%88%92)
 
-## 志愿者名单
+# GDG Suzhou 人员
 
 直接是 Github 用户名，如果愿意，加一段个人介绍。
 
-## 历次活动组织流程
+## 组织者
+
+## 宣传小组
+
+## 执行小组
+
+# 历次活动组织流程
 
 - [2016-12-18 Google Tensorflow By Googler](https://github.com/GDG-Suzhou/meetup/wiki/20161218-Google-Tensorflow-By-Googler)
