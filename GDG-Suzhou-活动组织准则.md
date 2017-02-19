@@ -1,3 +1,4 @@
+
 # 一 基本共识
 
 社区愿景：为开发者创建更好的链接
@@ -71,4 +72,4 @@
 
 # 社区管理参考
 
-[diycode 社区](https://www.diycode.cc/wiki)
+- [diycode 社区](https://www.diycode.cc/wiki)
