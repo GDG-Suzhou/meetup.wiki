@@ -1,5 +1,7 @@
 [GDG Suzhou 活动组织架构](https://github.com/GDG-Suzhou/meetup/wiki/GDG-Suzhou-%E6%B4%BB%E5%8A%A8%E7%BB%84%E7%BB%87%E6%9E%B6%E6%9E%84)
 
+[GDG Suzhou 活动组织流程](https://github.com/GDG-Suzhou/meetup/wiki/%E6%B4%BB%E5%8A%A8%E7%BB%84%E7%BB%87%E6%B5%81%E7%A8%8B)
+
 [2017 年度规划](https://github.com/GDG-Suzhou/meetup/wiki/2017-%E5%B9%B4%E5%BA%A6%E8%A7%84%E5%88%92)
 
 # GDG Suzhou 人员
