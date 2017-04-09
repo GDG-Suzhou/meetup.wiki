@@ -18,11 +18,11 @@
 活动宣传
 
 - [ ] Google 活动登记 [@William-Sang](https://github.com/William-Sang) 
-- [x] 报名表和调查表 [@hewen1125](https://github.com/hewen1125) 
-- [ ] 反馈表 [@hewen1125](https://github.com/hewen1125) 
-- [x] 微信 [@hewen1125](https://github.com/hewen1125)
-- [ ] 微博 [@DerekGrant](https://github.com/DerekGrant)
-- [ ] GDG 邮件群组 [@DerekGrant](https://github.com/DerekGrant)
+- [ ] 报名表和调查表 
+- [ ] 反馈表  
+- [ ] 微信  
+- [ ] 微博 
+- [ ] GDG 邮件群组  
 - [ ] 宣传文案 @CiCi
     - WTM && DS 介绍
     - 预热期，互动宣传
