@@ -31,3 +31,4 @@
 # 历次活动组织流程
 
 - [2016-12-18 Google Tensorflow By Googler](https://github.com/GDG-Suzhou/meetup/wiki/20161218-Google-Tensorflow-By-Googler)
+- [2017-05-07 Google WomenTechmakers](https://github.com/GDG-Suzhou/meetup/wiki/20170507-Google-Women-Techmakers-%E6%B4%BB%E5%8A%A8)
