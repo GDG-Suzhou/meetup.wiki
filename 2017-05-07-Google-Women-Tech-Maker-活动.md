@@ -2,10 +2,11 @@
 
 活动人员、内容
 -
-- [x] 活动时间: 2017-04-09 周日 全天
+- [x] 活动时间: 2017-05-07 周日 全天
+- [x] 主题内容: Google WTM Telling your story
+- [ ] 活动形式：演讲 + 论坛 + Desigh Spring
 - [ ] 活动地点: 西交利物浦图书馆 G23W（暂定）
 - [x] 组织者: [@hewen1125](https://github.com/hewen1125) [@William-Sang](https://github.com/William-Sang) [@DerekGrant](https://github.com/DerekGrant)
-- [x] 内容方向: Google WTM Telling your story
 - [x] 提纲提交时间: 2016年12月09日
 - [ ] PPT 提交日期: 
 - [ ] 审稿人:
