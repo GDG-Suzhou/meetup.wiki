@@ -16,6 +16,13 @@
    * [@William-Sang](https://github.com/William-Sang) 
    * [@DerekGrant](https://github.com/DerekGrant)
 
+嘉宾
+-
+- [ ] DSC 分享
+- [ ] 文思推荐
+- [ ] 技术人员
+- [ ] 论坛嘉宾
+
 活动宣传
 -
 - [x] Google 活动登记 [@DerekGrant](https://github.com/DerekGrant)
